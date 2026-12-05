@@ -1,0 +1,20 @@
+{
+  "name": "http_message_signatures",
+  "package": "http-message-signatures",
+  "version": "1.0.0",
+  "title": "مكتبة http_message_signatures — مكتبة http_message_signatures للغة APL للغة APL",
+  "description": "مكتبة http_message_signatures للغة APL. كلمات عربية للغة APL تلف حزمة http_message_signatures.",
+  "entry": "http_message_signatures_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "http-message-signatures"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "http_message_signatures"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-http_message_signatures"
+}
