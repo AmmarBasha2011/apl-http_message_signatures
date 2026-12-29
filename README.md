@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة http_message_signatures للغة APL
 
 مكتبة http_message_signatures للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `http_message_signatures`.
